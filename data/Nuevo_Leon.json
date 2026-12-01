@@ -1,0 +1,62 @@
+[
+  {
+    "id": "radio1",
+    "nombre": "Los 40",
+    "frecuencia": "88.5 FM",
+    "ciudad": "Monterrey",
+    "estado": "Nuevo León",
+    "logo": "https://cdn.instant.audio/images/logos/emisoras-com-mx/los-40-monterrey.png",
+    "stream": "https://18493.live.streamtheworld.com/LOS40_MTYAAC.aac",
+    "tipo": "audio/aac"
+  },
+  {
+    "id": "radio2",
+    "nombre": "Exa",
+    "frecuencia": "97.3",
+    "ciudad": "Monterrey",
+    "estado": "Nuevo León",
+    "logo": "https://cdn-profiles.tunein.com/s24582/images/logod.png?t=637853041630000000",
+    "stream": "https://18213.live.streamtheworld.com/XHRSMTYFM.mp3",
+    "tipo": "audio/aac"
+  },
+  {
+    "id": "radio3",
+    "nombre": "La Lupe",
+    "frecuencia": "105.3 FM",
+    "ciudad": "Monterrey",
+    "estado": "Nuevo León",
+    "logo": "https://cdn.instant.audio/images/logos/emisoras-com-mx/la-lupe-monterrey.png",
+    "stream": "https://mdstrm.com/audio/6737993c9422ca09f9b9ea70/icecast.audio?property=mmradio",
+    "tipo": "audio/aac"
+  },
+  {
+    "id": "radio4",
+    "nombre": "La Gran AW",
+    "frecuencia": "101.3 FM",
+    "ciudad": "Monterrey",
+    "estado": "Nuevo León",
+    "logo": "https://myradioenvivo.mx/public/uploads/radio_img/la-gran-aw/play_250_250.webp",
+    "stream": "https://mdstrm.com/audio/67378ab60639b6fb47c91763/icecast.audio?property=mmradio",
+    "tipo": "audio/aac"
+  },
+  {
+    "id": "radio5",
+    "nombre": "Hits",
+    "frecuencia": "106.1 FM",
+    "ciudad": "Monterrey",
+    "estado": "Nuevo León",
+    "logo": "https://i.iheart.com/v3/re/new_assets/6286d54e4820546084492253?ops=fit(960%2C960)%2Cresize(0%2C390)",
+    "stream": "https://mdstrm.com/audio/67378c85b95cc90e1003e224/icecast.audio?property=mmradio",
+    "tipo": "audio/aac"
+  },
+  {
+    "id": "radio6",
+    "nombre": "La Ke Buena",
+    "frecuencia": "104.9 FM",
+    "ciudad": "Monterrey",
+    "estado": "Nuevo León",
+    "logo": "https://cdn-profiles.tunein.com/s90316/images/logod.png?t=638863890440000000",
+    "stream": "https://mdstrm.com/audio/6737c447a675400dcf9348d1/icecast.audio?property=mmradio",
+    "tipo": "audio/aac"
+  }
+]
