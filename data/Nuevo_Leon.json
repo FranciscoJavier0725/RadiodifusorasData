@@ -91,16 +91,6 @@
   },
   {
     "id": "radio10",
-    "nombre": "Digital",
-    "frecuencia": "102.9 FM",
-    "ciudad": "Monterrey",
-    "estado": "Nuevo León",
-    "logo": "https://static.mytuner.mobi/media/tvos_radios/392/digital-1029-fm.2489034f.png",
-    "stream": "https://14543.live.streamtheworld.com/DIGITAL_1029FM.mp3",
-    "tipo": "audio/aac"
-  },
-  {
-    "id": "radio11",
     "nombre": "La Mejor",
     "frecuencia": "92.5 FM",
     "ciudad": "Monterrey",
@@ -110,17 +100,17 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio12",
+    "id": "radio11",
     "nombre": "Banda",
     "frecuencia": "93.3 FM",
     "ciudad": "Monterrey",
     "estado": "Nuevo León",
-    "logo": "https://cdn-profiles.tunein.com/s24606/images/logog.png?t=160375",
+    "logo": "https://banda933.com.mx/wp-content/themes/radio/images/ogp.png",
     "stream": "https://29306.live.streamtheworld.com/XHQQ_FMAAC.aac?pname=StandardPlayerV4&pversion=4.19.2-044&tdsdk=js-2.9&swm=false&banners=300x250%2C728x90&burst-time=15&sbmid=07fd7717-ab47-43de-9418-7500ffc17b36",
     "tipo": "audio/aac"
   },
   {
-    "id": "radio13",
+    "id": "radio12",
     "nombre": "La Caliente",
     "frecuencia": "94.1 FM",
     "ciudad": "Monterrey",
@@ -130,17 +120,17 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio14",
+    "id": "radio13",
     "nombre": "RG La Deportiva",
     "frecuencia": "690 AM",
     "ciudad": "Monterrey",
     "estado": "Nuevo León",
-    "logo": "https://static.mytuner.mobi/media/tvos_radios/262/la-caliente-fm-941.824b561a.png",
+    "logo": "https://mx.radio.net/300/rgladeportiva.png?version=db705941b17a7ffa1fc6061117433efca77f439a",
     "stream": "https://26283.live.streamtheworld.com/XERG_AM_MTY.mp3?dist=MMRadio",
     "tipo": "audio/aac"
   },
   {
-    "id": "radio15",
+    "id": "radio14",
     "nombre": "W Radio",
     "frecuencia": "90.9 FM",
     "ciudad": "Monterrey",
@@ -150,7 +140,7 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio16",
+    "id": "radio15",
     "nombre": "Opus",
     "frecuencia": "102.1 FM",
     "ciudad": "Monterrey",
