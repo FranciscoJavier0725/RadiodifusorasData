@@ -26,7 +26,7 @@
     "ciudad": "Monterrey",
     "estado": "Nuevo León",
     "logo": "https://cdn.instant.audio/images/logos/emisoras-com-mx/la-lupe-monterrey.png",
-    "stream": "https://mdstrm.com/audio/6737993c9422ca09f9b9ea70/icecast.audio?property=mmradio",
+    "stream": "https://29320.live.streamtheworld.com/XHLUPE_FM_MTY.mp3?dist=MMRadio",
     "tipo": "audio/aac"
   },
   {
@@ -36,7 +36,7 @@
     "ciudad": "Monterrey",
     "estado": "Nuevo León",
     "logo": "https://myradioenvivo.mx/public/uploads/radio_img/la-gran-aw/play_250_250.webp",
-    "stream": "https://mdstrm.com/audio/67378ab60639b6fb47c91763/icecast.audio?property=mmradio",
+    "stream": "https://18853.live.streamtheworld.com/XHAW_FM_MTY.mp3?dist=MMRadio",
     "tipo": "audio/aac"
   },
   {
@@ -46,7 +46,7 @@
     "ciudad": "Monterrey",
     "estado": "Nuevo León",
     "logo": "https://i.iheart.com/v3/re/new_assets/6286d54e4820546084492253?ops=fit(960%2C960)%2Cresize(0%2C390)",
-    "stream": "https://mdstrm.com/audio/67378c85b95cc90e1003e224/icecast.audio?property=mmradio",
+    "stream": "https://26153.live.streamtheworld.com/XHITS_FM_MTY.mp3?dist=MMRadio",
     "tipo": "audio/aac"
   },
   {
@@ -56,7 +56,7 @@
     "ciudad": "Monterrey",
     "estado": "Nuevo León",
     "logo": "https://cdn-profiles.tunein.com/s90316/images/logod.png?t=638863890440000000",
-    "stream": "https://mdstrm.com/audio/6737c447a675400dcf9348d1/icecast.audio?property=mmradio",
+    "stream": "https://19263.live.streamtheworld.com/XHLN_FM_LIN.mp3?dist=MMRadio",
     "tipo": "audio/aac"
   }
 ]
