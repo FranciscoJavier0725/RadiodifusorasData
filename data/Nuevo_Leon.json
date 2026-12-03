@@ -91,16 +91,6 @@
   },
   {
     "id": "radio10",
-    "nombre": "Digital",
-    "frecuencia": "102.9 FM",
-    "ciudad": "Monterrey",
-    "estado": "Nuevo León",
-    "logo": "https://static.mytuner.mobi/media/tvos_radios/392/digital-1029-fm.2489034f.png",
-    "stream": "https://14543.live.streamtheworld.com/DIGITAL_1029FM.mp3",
-    "tipo": "audio/aac"
-  },
-  {
-    "id": "radio11",
     "nombre": "La Mejor",
     "frecuencia": "92.5 FM",
     "ciudad": "Monterrey",
@@ -110,7 +100,7 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio12",
+    "id": "radio11",
     "nombre": "Banda",
     "frecuencia": "93.3 FM",
     "ciudad": "Monterrey",
@@ -120,7 +110,7 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio13",
+    "id": "radio12",
     "nombre": "La Caliente",
     "frecuencia": "94.1 FM",
     "ciudad": "Monterrey",
@@ -130,7 +120,7 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio14",
+    "id": "radio13",
     "nombre": "RG La Deportiva",
     "frecuencia": "690 AM",
     "ciudad": "Monterrey",
@@ -140,7 +130,7 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio15",
+    "id": "radio14",
     "nombre": "W Radio",
     "frecuencia": "90.9 FM",
     "ciudad": "Monterrey",
@@ -150,7 +140,7 @@
     "tipo": "audio/aac"
   },
   {
-    "id": "radio16",
+    "id": "radio15",
     "nombre": "Opus",
     "frecuencia": "102.1 FM",
     "ciudad": "Monterrey",
